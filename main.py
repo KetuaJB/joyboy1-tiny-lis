@@ -1,0 +1,6 @@
+import bisect,glob
+f=glob.glob('/input/*')[0];o=open('/output/'+f[7:-2]+'out','w')
+for s in[*open(f)][2::2]:
+ d=[]
+ for x in map(int,s.split()):i=bisect.bisect_left(d,x);d[i:i+1]=x,
+ print(len(d),file=o)
